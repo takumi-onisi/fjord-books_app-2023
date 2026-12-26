@@ -1,0 +1,30 @@
+ja:
+  books_app:
+    common:
+      title: BooksApp
+    navigation:
+      books: 書籍一覧
+      book: 書籍詳細
+      new_book: 書籍を登録
+      edit_book: 書籍を編集
+      destroy_book: 書籍を削除
+    messages:
+      books:
+        create:
+          success: 書籍を登録しました
+        update:
+          success: 書籍を更新しました
+        destroy:
+          success: 書籍を削除しました
+    errors:
+      save:
+        header: "%{count}件のエラーにより、書籍を保存できませんでした："
+    views:
+      books:
+        index:
+          title: 書籍一覧
+          book: 詳細
+        new:
+          title: 書籍の新規登録
+        edit:
+          title: 書籍の編集

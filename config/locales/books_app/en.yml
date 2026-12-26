@@ -1,0 +1,33 @@
+en:
+  books_app:
+    common:
+      title: BooksApp
+    navigation:
+      books: Back to books
+      book: Show this book
+      new_book: New book
+      edit_book: Edit this book
+      destroy_book: Destroy this book
+    messages:
+      books:
+        create:
+          success: Book was successfully created.
+        update:
+          success: Book was successfully updated.
+        destroy:
+          success: Book was successfully destroyed.
+    errors:
+      save:
+        header:
+          one: "%{count} error prohibited this book from being saved:"
+          other: "%{count} errors prohibited this book from being saved:"
+    views:
+      books:
+        index:
+          title: Books
+          book: Show this book
+        new:
+          title: New book
+        edit:
+          title: Editing book
+
