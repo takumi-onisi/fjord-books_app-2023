@@ -11,11 +11,11 @@ en:
     messages:
       books:
         create:
-          success: Book was successfully created.
+          success: "%{model} was successfully created."
         update:
-          success: Book was successfully updated.
+          success: "%{model} was successfully updated."
         destroy:
-          success: Book was successfully destroyed.
+          success: "%{model} was successfully destroyed."
     errors:
       save:
         header:

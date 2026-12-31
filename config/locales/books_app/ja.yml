@@ -11,11 +11,11 @@ ja:
     messages:
       books:
         create:
-          success: 書籍を登録しました
+          success: "%{model}を登録しました"
         update:
-          success: 書籍を更新しました
+          success: "%{model}を更新しました"
         destroy:
-          success: 書籍を削除しました
+          success: "%{model}を削除しました"
     errors:
       save:
         header: "%{count}件のエラーにより、書籍を保存できませんでした："
